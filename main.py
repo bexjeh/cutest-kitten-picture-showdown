@@ -1,9 +1,10 @@
-"""Cutest Kitten Picture Showdown entry.
+"""Cutest Kitten Picture Showdown entry, revision 2.
 
-Writes the entry picture (kitten.jpg, a 1024x1024 JPEG of a tiny orange
-tabby kitten peeking out of a knitted basket, paws on the rim, huge amber
-eyes on the camera in warm golden light) to entry.png in the output
-directory, byte for byte. Before reporting success the program
+Writes the entry picture (kitten.jpg, a 1024x1024 JPEG of a tiny grey
+tabby kitten sitting in a rain puddle, looking straight up at the camera
+with huge blue-grey eyes, a raindrop on its nose and wet whiskers, a small
+bright yellow umbrella tilted above it, warm rim light on damp fur) to
+entry.png in the output directory, byte for byte. Before reporting success the program
 verifies the written file itself: it must be a whole JPEG no larger
 than 1 MiB whose frame header reads 1024x1024 pixels.
 
@@ -22,6 +23,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = os.path.join(HERE, "kitten.jpg")
+# r2 picture: grey tabby in a rain puddle under a yellow umbrella — a fresh
+# scene the field has not used, with the kitten's upward gaze as the hook.
 JPEG_MAX_BYTES = 1048576
 EXPECTED_WIDTH = 1024
 EXPECTED_HEIGHT = 1024

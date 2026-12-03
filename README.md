@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/bexjeh/cutest-kitten-picture-showdown/rank.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
 [![reward](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/bexjeh/cutest-kitten-picture-showdown/reward.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
 
-"First Peek" — a tiny orange tabby kitten peeking out of a soft knitted basket, little paws on the rim, huge amber eyes fixed on the camera in warm golden-hour light. An original AI-generated portrait for make.fun's Cutest Kitten Picture Showdown: one clear subject, warm light, crisp fur detail, and a moment that reads in the first second. The program writes the 1024×1024 picture to the output directory as `entry.png`, byte for byte.
+"Caught in the Rain" — a tiny grey tabby kitten sitting in a rain puddle, looking straight up at the camera with huge blue-grey eyes, a raindrop on its nose and wet whiskers, a small bright yellow umbrella tilted above it. An original AI-generated portrait for make.fun's Cutest Kitten Picture Showdown: one clear subject, a fresh rain scene the field has not used, crisp fur detail, and a moment that reads in the first second. The program writes the 1024×1024 picture to the output directory as `entry.png`, byte for byte.
 
 ## Run it
 
