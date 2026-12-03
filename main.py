@@ -1,12 +1,21 @@
-"""Cutest Kitten Picture Showdown entry, revision 2.
+"""Cutest Kitten Picture Showdown entry, revision 3.
 
 Writes the entry picture (kitten.jpg, a 1024x1024 JPEG of a tiny grey
-tabby kitten sitting in a rain puddle, looking straight up at the camera
-with huge blue-grey eyes, a raindrop on its nose and wet whiskers, a small
-bright yellow umbrella tilted above it, warm rim light on damp fur) to
-entry.png in the output directory, byte for byte. Before reporting success the program
-verifies the written file itself: it must be a whole JPEG no larger
-than 1 MiB whose frame header reads 1024x1024 pixels.
+tabby kitten fast asleep on a laptop keyboard, its head resting on the
+keys, one small paw draped over the spacebar, warm screen glow on its
+face) to entry.png in the output directory, byte for byte. Before
+reporting success the program verifies the written file itself: it must
+be a whole JPEG no larger than 1 MiB whose frame header reads
+1024x1024 pixels.
+
+Revision 3 takes a new scene: v1 was an orange tabby peeking from a
+knitted basket and r2 a grey tabby in a rain puddle under an umbrella,
+and r2 scored well below v1 — the rain and umbrella cluttered the cute
+factor instead of framing the kitten's face. R3 makes the sleeping face
+the hero and the keyboard the joke. Freshness checked against all 2,576
+field titles: "keyboard" scores 0 hits; the first butterfly concept was
+rejected before use because "butterfly" scores 158 hits, including one
+entry with a cross-eyed kitten at a butterfly on its nose.
 
 The output directory is $MAKEFUN_OUTPUT_DIR when the harness sets it,
 otherwise /output when that directory exists (the path the bounty rules
@@ -23,8 +32,9 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = os.path.join(HERE, "kitten.jpg")
-# r2 picture: grey tabby in a rain puddle under a yellow umbrella — a fresh
-# scene the field has not used, with the kitten's upward gaze as the hook.
+# r3 picture: grey tabby kitten asleep on a laptop keyboard, paw on the
+# spacebar — a fresh scene the field has not used, with the sleeping
+# face as the hero.
 JPEG_MAX_BYTES = 1048576
 EXPECTED_WIDTH = 1024
 EXPECTED_HEIGHT = 1024
